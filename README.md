@@ -1,5 +1,4 @@
 ## Ola! 💻📚
----
 Me chamo Gabriel, sou um analista de dados iniciante.
 Consigo analizar desde planilhas ate arquivos json e txt com certa facilidade, posso gerar insights realistas sobre seu negocio ou capturar dados da internet.
 
