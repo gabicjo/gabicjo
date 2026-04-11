@@ -1,12 +1,26 @@
-## Ola! 💻📚
-Me chamo Gabriel, sou um analista de dados iniciante.
-Consigo analizar desde planilhas ate arquivos json e txt com certa facilidade, posso gerar insights realistas sobre seu negocio ou capturar dados da internet.
+# Oi, eu sou o Gabriel 💻📚
 
-Atualmente trabalho com uma unica ferramenta, Python, que é absolutamente mais poderosa do que ferramentas sozinhas como o Excel e SQL. Gero planilhas em segundos, posso integrar uma decisão de IA nisso entre muito mais coisas! O poder do Python é realmente imprecionante.
+Tenho 15 anos e sou estudante do 2º ano do ensino médio. Tenho algumas habilidades com back-end, com noção de front-end e análise de dados utilizando Python.
+Consigo criar REST APIs utilizando o framework *Flask*, gerir bancos de dados utilizando sqlite3 e postgreSQL. Também consigo manipular planilhas e bancos de dados SQL utilizando o *pandas*, trazendo insights valiosos sobre algum negócio ou criar relatórios com dados disponíveis na internet.
 
-Atualmente sou um estudante do ensino medio barsileiro e busco oportunidades para aperfeiçoar meus conhecimentos!
+Atualmente trabalho com o **Python** como minha linguagem principal, mas tenho um conhecimento intermediário em JavaScript, e tecnologias front-end como HTML e CSS. Além disso, também tenho habilidade com _design_ e _storymake_
 
-Algumas das minhas principais habilidades:
-- Pandas: analise de dados em formato de planilha
-- JSON: analisar dados de um json
-- AI: Posso integrar uma ferramenta de IA ao seu projeto
+---
+
+## 🛠️ Stack
+
+- **Flask**: Criação de REST APis
+- **Sqlite3 e PostgressSQL**: Manipulação de bancos de dados relacioanais.
+- **Pandas**: Análise e organização de dados, trazendo insights relevantes.
+- **Plotly**: Gerar gráficos de vários formatos com os dados analisados.
+- **Streamlit**: Dashboards totalmente interativos e dinâmicos com dados reais.
+- **HTML, CSS e JS**: Stack básica de front-end
+- **AI**: Utilizo de ferramentas de IA tanto na produção quanto no produto final, com revisão humana.
+- **Git e GitHub**: Versionamento de código e colaboração
+---
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,flask,sqlite,git,html,css,js,linux&theme=dark" />
+  </a>
+</p>
+<p align="center">feito com curiosidade e café ☕</p>
